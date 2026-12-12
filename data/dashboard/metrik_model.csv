@@ -1,0 +1,73 @@
+Skenario,Model,Metrik,Nilai,Kelas,Jenis,Waktu Latih (detik)
+Tanpa penanganan,Decision Tree,Accuracy,0.8138439013984816,Semua,Ringkasan,45.8
+Tanpa penanganan,Random Forest,Accuracy,0.8103565853390517,Semua,Ringkasan,1015.5
+Tanpa penanganan,XGBoost,Accuracy,0.8419363492099403,Semua,Ringkasan,173.1
+Dengan penanganan,Decision Tree,Accuracy,0.5560863199604404,Semua,Ringkasan,43.1
+Dengan penanganan,Random Forest,Accuracy,0.600755639012692,Semua,Ringkasan,770.7
+Dengan penanganan,XGBoost,Accuracy,0.6542806077431991,Semua,Ringkasan,76.2
+Tanpa penanganan,Decision Tree,Balanced Accuracy,0.3037989672102955,Semua,Ringkasan,45.8
+Tanpa penanganan,Random Forest,Balanced Accuracy,0.2770242786034327,Semua,Ringkasan,1015.5
+Tanpa penanganan,XGBoost,Balanced Accuracy,0.3798882403038008,Semua,Ringkasan,173.1
+Dengan penanganan,Decision Tree,Balanced Accuracy,0.6443154004675171,Semua,Ringkasan,43.1
+Dengan penanganan,Random Forest,Balanced Accuracy,0.6776024228445193,Semua,Ringkasan,770.7
+Dengan penanganan,XGBoost,Balanced Accuracy,0.7219705038154487,Semua,Ringkasan,76.2
+Tanpa penanganan,Decision Tree,Macro F1,0.3172174130721988,Semua,Ringkasan,45.8
+Tanpa penanganan,Random Forest,Macro F1,0.2734075921530896,Semua,Ringkasan,1015.5
+Tanpa penanganan,XGBoost,Macro F1,0.4178141675879941,Semua,Ringkasan,173.1
+Dengan penanganan,Decision Tree,Macro F1,0.3658356791018384,Semua,Ringkasan,43.1
+Dengan penanganan,Random Forest,Macro F1,0.3984441871036056,Semua,Ringkasan,770.7
+Dengan penanganan,XGBoost,Macro F1,0.4375502544878432,Semua,Ringkasan,76.2
+Tanpa penanganan,Decision Tree,Weighted F1,0.7654063307881764,Semua,Ringkasan,45.8
+Tanpa penanganan,Random Forest,Weighted F1,0.7451511012494711,Semua,Ringkasan,1015.5
+Tanpa penanganan,XGBoost,Weighted F1,0.8170598868507406,Semua,Ringkasan,173.1
+Dengan penanganan,Decision Tree,Weighted F1,0.625159538524488,Semua,Ringkasan,43.1
+Dengan penanganan,Random Forest,Weighted F1,0.6597582592452447,Semua,Ringkasan,770.7
+Dengan penanganan,XGBoost,Weighted F1,0.7062690264685517,Semua,Ringkasan,76.2
+Tanpa penanganan,Decision Tree,Recall,0.0,Severity 1,Recall per kelas,45.8
+Tanpa penanganan,Random Forest,Recall,0.0,Severity 1,Recall per kelas,1015.5
+Tanpa penanganan,XGBoost,Recall,0.066840926064227,Severity 1,Recall per kelas,173.1
+Dengan penanganan,Decision Tree,Recall,0.7942494398805079,Severity 1,Recall per kelas,43.1
+Dengan penanganan,Random Forest,Recall,0.786034353995519,Severity 1,Recall per kelas,770.7
+Dengan penanganan,XGBoost,Recall,0.8371919342793129,Severity 1,Recall per kelas,76.2
+Tanpa penanganan,Decision Tree,Recall,0.9788232526445584,Severity 2,Recall per kelas,45.8
+Tanpa penanganan,Random Forest,Recall,0.9928775391005256,Severity 2,Recall per kelas,1015.5
+Tanpa penanganan,XGBoost,Recall,0.9633696216496852,Severity 2,Recall per kelas,173.1
+Dengan penanganan,Decision Tree,Recall,0.5271513401259005,Severity 2,Recall per kelas,43.1
+Dengan penanganan,Random Forest,Recall,0.5695413394769291,Severity 2,Recall per kelas,770.7
+Dengan penanganan,XGBoost,Recall,0.627603997663703,Severity 2,Recall per kelas,76.2
+Tanpa penanganan,Decision Tree,Recall,0.1953830454956776,Severity 3,Recall per kelas,45.8
+Tanpa penanganan,Random Forest,Recall,0.1142494079593369,Severity 3,Recall per kelas,1015.5
+Tanpa penanganan,XGBoost,Recall,0.4296771212383758,Severity 3,Recall per kelas,173.1
+Dengan penanganan,Decision Tree,Recall,0.6776410789580084,Severity 3,Recall per kelas,43.1
+Dengan penanganan,Random Forest,Recall,0.7365948516529005,Severity 3,Recall per kelas,770.7
+Dengan penanganan,XGBoost,Recall,0.7719825179537534,Severity 3,Recall per kelas,76.2
+Tanpa penanganan,Decision Tree,Recall,0.0409895707009459,Severity 4,Recall per kelas,45.8
+Tanpa penanganan,Random Forest,Recall,0.0009701673538685,Severity 4,Recall per kelas,1015.5
+Tanpa penanganan,XGBoost,Recall,0.0596652922629153,Severity 4,Recall per kelas,173.1
+Dengan penanganan,Decision Tree,Recall,0.5782197429056513,Severity 4,Recall per kelas,43.1
+Dengan penanganan,Random Forest,Recall,0.6182391462527286,Severity 4,Recall per kelas,770.7
+Dengan penanganan,XGBoost,Recall,0.6511035653650254,Severity 4,Recall per kelas,76.2
+Tanpa penanganan,Decision Tree,F1,0.0,Severity 1,F1 per kelas,45.8
+Tanpa penanganan,Random Forest,F1,0.0,Severity 1,F1 per kelas,1015.5
+Tanpa penanganan,XGBoost,F1,0.1211096075778078,Severity 1,F1 per kelas,173.1
+Dengan penanganan,Decision Tree,F1,0.1256238372264713,Severity 1,F1 per kelas,43.1
+Dengan penanganan,Random Forest,F1,0.156429978077509,Severity 1,F1 per kelas,770.7
+Dengan penanganan,XGBoost,F1,0.177464677247002,Severity 1,F1 per kelas,76.2
+Tanpa penanganan,Decision Tree,F1,0.8950187108953415,Severity 2,F1 per kelas,45.8
+Tanpa penanganan,Random Forest,F1,0.8932841662363633,Severity 2,F1 per kelas,1015.5
+Tanpa penanganan,XGBoost,F1,0.9079694327317488,Severity 2,F1 per kelas,173.1
+Dengan penanganan,Decision Tree,F1,0.6725104137021034,Severity 2,F1 per kelas,43.1
+Dengan penanganan,Random Forest,F1,0.7103607021804018,Severity 2,F1 per kelas,770.7
+Dengan penanganan,XGBoost,F1,0.7568392477194354,Severity 2,F1 per kelas,76.2
+Tanpa penanganan,Decision Tree,F1,0.2993113008597678,Severity 3,F1 per kelas,45.8
+Tanpa penanganan,Random Forest,F1,0.1984084525879363,Severity 3,F1 per kelas,1015.5
+Tanpa penanganan,XGBoost,F1,0.5339506172839507,Severity 3,F1 per kelas,173.1
+Dengan penanganan,Decision Tree,F1,0.4990181552661614,Severity 3,F1 per kelas,43.1
+Dengan penanganan,Random Forest,F1,0.516902207690437,Severity 3,F1 per kelas,770.7
+Dengan penanganan,XGBoost,F1,0.56593201081165,Severity 3,F1 per kelas,76.2
+Tanpa penanganan,Decision Tree,F1,0.0745396405336862,Severity 4,F1 per kelas,45.8
+Tanpa penanganan,Random Forest,F1,0.0019377497880586,Severity 4,F1 per kelas,1015.5
+Tanpa penanganan,XGBoost,F1,0.1082270127584689,Severity 4,F1 per kelas,173.1
+Dengan penanganan,Decision Tree,F1,0.1661903102126176,Severity 4,F1 per kelas,43.1
+Dengan penanganan,Random Forest,F1,0.2100838604660746,Severity 4,F1 per kelas,770.7
+Dengan penanganan,XGBoost,F1,0.2499650821732855,Severity 4,F1 per kelas,76.2

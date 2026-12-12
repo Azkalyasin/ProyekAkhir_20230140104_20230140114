@@ -1,0 +1,49 @@
+Model,Severity_Aktual,Severity_Prediksi,Jumlah,Persen_Baris
+Decision Tree,1,1,2127,79.42
+Decision Tree,1,2,128,4.78
+Decision Tree,1,3,392,14.64
+Decision Tree,1,4,31,1.16
+Decision Tree,2,1,23204,9.41
+Decision Tree,2,2,129966,52.72
+Decision Tree,2,3,52956,21.48
+Decision Tree,2,4,40418,16.39
+Decision Tree,3,1,5708,10.99
+Decision Tree,3,2,7118,13.7
+Decision Tree,3,3,35196,67.76
+Decision Tree,3,4,3917,7.54
+Decision Tree,4,1,146,1.77
+Decision Tree,4,2,2754,33.4
+Decision Tree,4,3,578,7.01
+Decision Tree,4,4,4768,57.82
+Random Forest,1,1,2105,78.6
+Random Forest,1,2,125,4.67
+Random Forest,1,3,410,15.31
+Random Forest,1,4,38,1.42
+Random Forest,2,1,18609,7.55
+Random Forest,2,2,140417,56.95
+Random Forest,2,3,56941,23.1
+Random Forest,2,4,30577,12.4
+Random Forest,3,1,3417,6.58
+Random Forest,3,2,5690,10.96
+Random Forest,3,3,38258,73.66
+Random Forest,3,4,4574,8.81
+Random Forest,4,1,104,1.26
+Random Forest,4,2,2564,31.09
+Random Forest,4,3,480,5.82
+Random Forest,4,4,5098,61.82
+XGBoost,1,1,2242,83.72
+XGBoost,1,2,144,5.38
+XGBoost,1,3,266,9.93
+XGBoost,1,4,26,0.97
+XGBoost,2,1,17211,6.98
+XGBoost,2,2,154732,62.76
+XGBoost,2,3,48775,19.78
+XGBoost,2,4,25826,10.48
+XGBoost,3,1,3020,5.81
+XGBoost,3,2,5332,10.27
+XGBoost,3,3,40096,77.2
+XGBoost,3,4,3491,6.72
+XGBoost,4,1,116,1.41
+XGBoost,4,2,2138,25.93
+XGBoost,4,3,623,7.56
+XGBoost,4,4,5369,65.11

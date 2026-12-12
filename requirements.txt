@@ -1,0 +1,7 @@
+# Dijalankan di Google Colab (Python 3)
+pyspark==4.0.5
+xgboost==3.4.1
+pandas
+numpy
+matplotlib
+seaborn

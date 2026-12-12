@@ -1,0 +1,91 @@
+Model,Fitur,Importance,Peringkat
+Decision Tree,Distance(mi),0.37895,1
+Decision Tree,Weather_Condition,0.13852,2
+Decision Tree,Month,0.134,3
+Decision Tree,State,0.1176,4
+Decision Tree,Traffic_Signal,0.11029,5
+Decision Tree,Start_Lat,0.04049,6
+Decision Tree,Hour,0.02573,7
+Decision Tree,Wind_Direction,0.01307,8
+Decision Tree,Start_Lng,0.0125,9
+Decision Tree,Crossing,0.00888,10
+Decision Tree,Stop,0.00724,11
+Decision Tree,Pressure(in),0.00617,12
+Decision Tree,Is_Weekend,0.00203,13
+Decision Tree,Temperature(F),0.00124,14
+Decision Tree,Sunrise_Sunset,0.0011,15
+Decision Tree,Junction,0.00085,16
+Decision Tree,Visibility(mi),0.00028,17
+Decision Tree,Precipitation(in),0.00023,18
+Decision Tree,Give_Way,0.00022,19
+Decision Tree,Humidity(%),0.00021,20
+Decision Tree,DayOfWeek,0.00021,21
+Decision Tree,No_Exit,0.00011,22
+Decision Tree,Wind_Speed(mph),9e-05,23
+Decision Tree,Amenity,0.0,24
+Decision Tree,Bump,0.0,25
+Decision Tree,Railway,0.0,26
+Decision Tree,Roundabout,0.0,27
+Decision Tree,Station,0.0,28
+Decision Tree,Traffic_Calming,0.0,29
+Decision Tree,Turning_Loop,0.0,30
+Random Forest,Distance(mi),0.40115,1
+Random Forest,Weather_Condition,0.09458,2
+Random Forest,State,0.08364,3
+Random Forest,Month,0.08207,4
+Random Forest,Traffic_Signal,0.06912,5
+Random Forest,Start_Lng,0.0427,6
+Random Forest,Wind_Direction,0.0421,7
+Random Forest,Start_Lat,0.03946,8
+Random Forest,Crossing,0.0354,9
+Random Forest,Pressure(in),0.02889,10
+Random Forest,Hour,0.02366,11
+Random Forest,Temperature(F),0.0214,12
+Random Forest,Is_Weekend,0.00723,13
+Random Forest,Stop,0.00578,14
+Random Forest,Humidity(%),0.00575,15
+Random Forest,Sunrise_Sunset,0.00397,16
+Random Forest,Wind_Speed(mph),0.00316,17
+Random Forest,DayOfWeek,0.00286,18
+Random Forest,Visibility(mi),0.0021,19
+Random Forest,Junction,0.00207,20
+Random Forest,Station,0.00096,21
+Random Forest,Precipitation(in),0.00092,22
+Random Forest,Amenity,0.0006,23
+Random Forest,Give_Way,0.00018,24
+Random Forest,Railway,0.00016,25
+Random Forest,No_Exit,6e-05,26
+Random Forest,Traffic_Calming,2e-05,27
+Random Forest,Bump,1e-05,28
+Random Forest,Roundabout,0.0,29
+Random Forest,Turning_Loop,0.0,30
+XGBoost,Distance(mi),0.17571,1
+XGBoost,Traffic_Signal,0.13741,2
+XGBoost,Month,0.09919,3
+XGBoost,Crossing,0.08349,4
+XGBoost,Stop,0.06789,5
+XGBoost,Weather_Condition,0.0598,6
+XGBoost,Is_Weekend,0.04222,7
+XGBoost,State,0.03994,8
+XGBoost,Wind_Direction,0.02943,9
+XGBoost,Sunrise_Sunset,0.02812,10
+XGBoost,Pressure(in),0.0261,11
+XGBoost,Start_Lng,0.02518,12
+XGBoost,Hour,0.02294,13
+XGBoost,Start_Lat,0.02224,14
+XGBoost,Amenity,0.01684,15
+XGBoost,Junction,0.01535,16
+XGBoost,Station,0.01478,17
+XGBoost,Wind_Speed(mph),0.01335,18
+XGBoost,Temperature(F),0.01333,19
+XGBoost,Give_Way,0.01177,20
+XGBoost,Railway,0.01117,21
+XGBoost,Humidity(%),0.007,22
+XGBoost,DayOfWeek,0.00676,23
+XGBoost,Traffic_Calming,0.00619,24
+XGBoost,Precipitation(in),0.00593,25
+XGBoost,Visibility(mi),0.00568,26
+XGBoost,No_Exit,0.00566,27
+XGBoost,Bump,0.00423,28
+XGBoost,Roundabout,0.0023,29
+XGBoost,Turning_Loop,0.0,30
