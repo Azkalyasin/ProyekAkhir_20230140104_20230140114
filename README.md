@@ -64,11 +64,7 @@ ProyekAkhir_20230140104_NIM2/
 | Penyimpanan | Google Drive |
 | Dasbor | Tableau Public; dasbor web memakai Leaflet 1.9.4 dan Chart.js dari CDN |
 
-Di Colab, jalankan sel berikut sekali di awal setiap notebook bila versi PySpark atau XGBoost belum sesuai:
 
-```python
-!pip install -q pyspark==4.0.5 xgboost==3.4.1
-```
 
 ---
 
@@ -90,25 +86,11 @@ Untuk setiap notebook: buka di Colab, pilih **Runtime → Run all**, lalu izinka
 Sel tuning Random Forest di `01_modeling` boleh dilewati (tidak dijalankan) agar lebih cepat; sel simpan model tetap berjalan.
 
 ### 2. Dasbor
-- **Tableau Public:** hubungkan setiap CSV di `data/dashboard/` sebagai sumber data terpisah. Langkah lengkapnya ada di [`docs/panduan_dashboard_tableau.md`](docs/panduan_dashboard_tableau.md). Tautan dasbor: (isi: tautan Tableau Public).
-- **Dasbor web (opsional):**
-  ```bash
-  cd src/web_dashboard
-  python build_data.py        # membuat ulang data.js dari data/dashboard/*.csv
-  python -m http.server 8000  # buka http://localhost:8000
-  ```
-  Versi daring: https://dasbor-kecelakaan-us.vercel.app
 
-### Memakai model yang sudah disertakan (tanpa melatih ulang)
-1. Kompres isi folder `models/` menjadi `us_accidents_models.zip`. File `metadata.json` harus berada di root zip.
-2. Unggah zip itu ke `MyDrive/US_Accidents_models/`.
-3. Jalankan `02_dashboard_prep` saja.
+<img width="1600" height="848" alt="WhatsApp Image 2026-12-13 at 22 30 59" src="https://github.com/user-attachments/assets/d7486448-e5be-4c4b-b332-97409b9aef84" />
+<img width="1600" height="845" alt="WhatsApp Image 2026-12-13 at 22 30 59 (1)" src="https://github.com/user-attachments/assets/8352b023-8d25-4f66-8637-f5f7f73d4d72" />
+<img width="1600" height="848" alt="WhatsApp Image 2026-12-13 at 22 30 59 (2)" src="https://github.com/user-attachments/assets/a762a60c-65d1-491b-bec2-ac719a33d790" />
 
----
 
-## Catatan reprodusibilitas
-
-- **Seed.** Seed acak ditetapkan 42 (`SEED`). `02_dashboard_prep` mengulang sampling dan split yang sama persis dengan `01_modeling`, lalu memeriksa bahwa confusion matrix XGBoost identik dengan hasil evaluasi.
-- **Output notebook.** `01_modeling` menyimpan output dari eksekusi awal; angka di laporan berasal dari eksekusi tersebut.
 - **Akurasi turun setelah penanganan imbalance.** Data uji dibiarkan berdistribusi asli (Severity 2 sekitar 80%). Akurasi turun (0,84 → 0,65) karena model tidak lagi menebak Severity 2 untuk semua kasus.
 - **Potensi kebocoran fitur.** Fitur `Distance(mi)` baru diketahui setelah kecelakaan berdampak, sehingga berpotensi bocor. Kinerja model pada saat laporan pertama masuk kemungkinan lebih rendah.
