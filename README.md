@@ -86,11 +86,10 @@ Untuk setiap notebook: buka di Colab, pilih **Runtime → Run all**, lalu izinka
 Sel tuning Random Forest di `01_modeling` boleh dilewati (tidak dijalankan) agar lebih cepat; sel simpan model tetap berjalan.
 
 ### 2. Dasbor
-
-<img width="1600" height="848" alt="WhatsApp Image 2026-12-13 at 22 30 59" src="https://github.com/user-attachments/assets/d7486448-e5be-4c4b-b332-97409b9aef84" />
+#Dasboard Sebaran Wilayah
 <img width="1600" height="845" alt="WhatsApp Image 2026-12-13 at 22 30 59 (1)" src="https://github.com/user-attachments/assets/8352b023-8d25-4f66-8637-f5f7f73d4d72" />
+#Dasboard Waktu dan Faktor
+<img width="1600" height="848" alt="WhatsApp Image 2026-12-13 at 22 30 59" src="https://github.com/user-attachments/assets/d7486448-e5be-4c4b-b332-97409b9aef84" />
+#Dasboard Evaluasi Model
 <img width="1600" height="848" alt="WhatsApp Image 2026-12-13 at 22 30 59 (2)" src="https://github.com/user-attachments/assets/a762a60c-65d1-491b-bec2-ac719a33d790" />
 
-
-- **Akurasi turun setelah penanganan imbalance.** Data uji dibiarkan berdistribusi asli (Severity 2 sekitar 80%). Akurasi turun (0,84 → 0,65) karena model tidak lagi menebak Severity 2 untuk semua kasus.
-- **Potensi kebocoran fitur.** Fitur `Distance(mi)` baru diketahui setelah kecelakaan berdampak, sehingga berpotensi bocor. Kinerja model pada saat laporan pertama masuk kemungkinan lebih rendah.
