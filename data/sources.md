@@ -19,10 +19,6 @@ Dataset mentah **tidak disertakan** di repositori ini karena ukurannya besar. Ca
 2. Ekstrak arsipnya dan ambil `US_Accidents_March23.csv`.
 3. Unggah ke root Google Drive (`MyDrive/US_Accidents_March23.csv`).
 
-Rujukan:
-- S. Moosavi, M. H. Samavatian, S. Parthasarathy, dan R. Ramnath, "A Countrywide Traffic Accident Dataset," arXiv:1906.05409, 2019.
-- S. Moosavi, M. H. Samavatian, S. Parthasarathy, R. Teodorescu, dan R. Ramnath, "Accident Risk Prediction based on Heterogeneous Sparse Data: New Dataset and Insights," Proc. 27th ACM SIGSPATIAL, 2019.
-
 ## Isi folder `dashboard/`
 
 Sebelas CSV hasil `notebooks/02_dashboard_prep.ipynb`. Semuanya berupa data agregat atau sampel kecil, sehingga ringan dan aman dibagikan. File-file ini juga menjadi sumber data dasbor Tableau.
